@@ -37,6 +37,7 @@ window.addEventListener("scroll", () => {
 
 const galleryButtons = [...document.querySelectorAll("[data-gallery]")];
 const lightbox = document.querySelector("#lightbox");
+if (lightbox) {
 const lightboxImage = document.querySelector("#lightbox-image");
 const lightboxCaption = document.querySelector("#lightbox-caption");
 const lightboxClose = document.querySelector(".lightbox-close");
@@ -100,3 +101,4 @@ document.addEventListener("keydown", (event) => {
     }
   }
 });
+}
