@@ -1097,6 +1097,10 @@ body.lightbox-open {
   object-position: center 30%;
 }
 
+.page-split-photo img.portrait-crop.breakdance-crop {
+  object-position: center 56%;
+}
+
 .info-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
